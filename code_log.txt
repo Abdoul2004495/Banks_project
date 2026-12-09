@@ -1,0 +1,21 @@
+26-Dec-09-11:26:07 : Preliminaries complete. Initiating ETL process
+26-Dec-09-11:26:11 : Data extraction complete. Initiating Transformation process
+26-Dec-09-11:26:11 : Data transformation complete. Initiating Loading process
+26-Dec-09-11:26:11 : Data saved to CSV file
+26-Dec-09-11:26:11 : SQL Connection initiated
+26-Dec-09-11:26:11 : Data loaded to Database as a table, Executing queries
+26-Dec-09-11:26:11 : Process Complete
+26-Dec-09-11:26:11 : Server connection closed
+26-Dec-09-13:47:56 : Preliminaries complete. Initiating ETL process
+26-Dec-09-13:48:04 : Data extraction complete. Initiating Transformation process
+26-Dec-09-13:48:04 : Data transformation complete. Initiating Loading process
+26-Dec-09-13:48:04 : Data saved to CSV file
+26-Dec-09-13:48:04 : SQL Connection initiated
+26-Dec-09-13:49:29 : Preliminaries complete. Initiating ETL process
+26-Dec-09-13:49:41 : Data extraction complete. Initiating Transformation process
+26-Dec-09-13:49:41 : Data transformation complete. Initiating Loading process
+26-Dec-09-13:49:41 : Data saved to CSV file
+26-Dec-09-13:49:41 : SQL Connection initiated
+26-Dec-09-13:49:41 : Data loaded to Database as a table, Executing queries
+26-Dec-09-13:49:41 : Process Complete
+26-Dec-09-13:49:41 : Server connection closed
